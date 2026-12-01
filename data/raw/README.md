@@ -1,0 +1,1 @@
+Исходный набор: https://github.com/TheMLGuy/Game-of-Thrones-Dataset . Файлы character-deaths.csv, battles.csv и character-predictions.csv. Обработка выполнена в лабораторной 10. Исходные учебные методички в публичный репозиторий не загружаются.

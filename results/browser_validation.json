@@ -1,0 +1,13 @@
+{
+  "initial_rows": 916,
+  "load_ms": 224.37,
+  "year_299_rows": 155,
+  "drilldown_rows": 35,
+  "no_death_record_rows": 610,
+  "empty_search_passed": true,
+  "reset_passed": true,
+  "sorting_passed": true,
+  "mobile_no_page_overflow": true,
+  "javascript_errors": [],
+  "last_render_ms": 25.400000005960464
+}

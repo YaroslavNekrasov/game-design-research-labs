@@ -1,0 +1,917 @@
+﻿character_id,name,house,death_year,book_of_death,is_dead,death_type,appearances
+1,Addam Marbrand,Lannister,,,False,Не указан в источнике,4
+2,Aegon Frey (Jinglebell),Без принадлежности,299,3,True,Не указан в источнике,1
+3,Aegon Targaryen,Targaryen,,,False,Не указан в источнике,1
+4,Adrack Humble,Greyjoy,300,5,True,Не указан в источнике,1
+5,Aemon Costayne,Lannister,,,False,Не указан в источнике,1
+6,Aemon Estermont,Baratheon,,,False,Не указан в источнике,2
+7,Aemon Targaryen (son of Maekar I),Night's Watch,300,4,True,Не указан в источнике,3
+8,Aenys Frey,Без принадлежности,300,5,True,Не указан в источнике,4
+9,Aeron Greyjoy,Greyjoy,,,False,Не указан в источнике,2
+10,Aethan,Night's Watch,,,False,Не указан в источнике,1
+11,Aggar,Greyjoy,299,2,True,Не указан в источнике,1
+12,Aggo,Targaryen,,,False,Не указан в источнике,4
+13,Alan of Rosby,Night's Watch,300,5,True,Не указан в источнике,3
+14,Alayaya,Без принадлежности,,,False,Не указан в источнике,1
+15,Albar Royce,Arryn,,,False,Не указан в источнике,2
+16,Albett,Night's Watch,,,False,Не указан в источнике,1
+17,Alebelly,Stark,299,2,True,Не указан в источнике,1
+18,Alerie Hightower,Tyrell,,,False,Не указан в источнике,2
+19,Alesander Staedmon,Baratheon,,,False,Не указан в источнике,1
+20,Alester Florent,Baratheon,300,4,True,Не указан в источнике,2
+21,Alia of Braavos,Без принадлежности,,,False,Не указан в источнике,1
+22,Alla Tyrell,Tyrell,,,False,Не указан в источнике,2
+23,Allard Seaworth,Baratheon,299,2,True,Не указан в источнике,1
+24,Alliser Thorne,Night's Watch,,,False,Не указан в источнике,4
+25,Alyn,Stark,298,3,True,Не указан в источнике,1
+26,Alyn Ambrose,Tyrell,,,False,Не указан в источнике,2
+27,Alyn Estermont,Baratheon,,,False,Не указан в источнике,2
+28,Alyn Stackspear,Lannister,,,False,Не указан в источнике,1
+29,Alys Karstark,Stark,,,False,Не указан в источнике,1
+30,Alysane Mormont,Stark,,,False,Не указан в источнике,1
+31,Alyx Frey,Без принадлежности,,,False,Не указан в источнике,1
+32,Ambrode,Greyjoy,,,False,Не указан в источнике,1
+33,Amory Lorch,Lannister,299,2,True,Не указан в источнике,1
+34,Andar Royce,Arryn,,,False,Не указан в источнике,1
+35,Andrew Estermont,Baratheon,,,False,Не указан в источнике,1
+36,Andrey Dalt,Martell,,,False,Не указан в источнике,1
+37,Andrik,Greyjoy,,,False,Не указан в источнике,1
+38,Anguy,Без принадлежности,,,False,Не указан в источнике,2
+39,Antario Jast,Lannister,,,False,Не указан в источнике,1
+40,Anvil Ryn,Без принадлежности,299,3,True,Не указан в источнике,1
+41,Anya Waynwood,Arryn,,,False,Не указан в источнике,2
+42,Archibald Yronwood,Martell,,,False,Не указан в источнике,1
+43,Ardrian Celtigar,Baratheon,,,False,Не указан в источнике,2
+44,Areo Hotah,Martell,,,False,Не указан в источнике,2
+45,Arianne Martell,Martell,,,False,Не указан в источнике,2
+46,Arneld,Lannister,,,False,Не указан в источнике,1
+47,Arnolf Karstark,Stark,,,False,Не указан в источнике,1
+48,Aron Santagar,Lannister,299,2,True,Не указан в источнике,2
+49,Arron,Night's Watch,,,False,Не указан в источнике,2
+50,Arron Qorgyle,Martell,,,False,Не указан в источнике,1
+51,Arryk (Guard),Tyrell,,,False,Не указан в источнике,2
+52,Arson,Wildling,,,False,Не указан в источнике,1
+53,Arthor Karstark,Stark,,,False,Не указан в источнике,1
+54,Arwyn Frey,Без принадлежности,,,False,Не указан в источнике,1
+55,Arwyn Oakheart,Tyrell,,,False,Не указан в источнике,1
+56,Arya Stark,Stark,,,False,Не указан в источнике,5
+57,Arys Oakheart,Lannister,300,4,True,Не указан в источнике,3
+58,Asha Greyjoy,Greyjoy,,,False,Не указан в источнике,3
+59,Aurane Waters,Lannister,,,False,Не указан в источнике,2
+60,Axell Florent,Baratheon,,,False,Не указан в источнике,3
+61,Azzak,Без принадлежности,,,False,Не указан в источнике,1
+62,Ballabar,Lannister,,,False,Не указан в источнике,1
+63,Balon Swann,Lannister,,,False,Не указан в источнике,5
+64,Bannen,Night's Watch,299,3,True,Не указан в источнике,1
+65,Barbrey Dustin,Stark,,,False,Не указан в источнике,1
+66,Barra,Без принадлежности,299,2,True,Не указан в источнике,1
+67,Barristan Selmy,Targaryen,,,False,Не указан в источнике,4
+68,Barsena,Без принадлежности,300,5,True,Не указан в источнике,1
+69,Barth (brewer),Stark,,,False,Не указан в источнике,1
+70,Bass,Night's Watch,,,False,Не указан в источнике,1
+71,Bayard Norcross,Tyrell,,,False,Не указан в источнике,1
+72,Bearded Ben,Night's Watch,,,False,Не указан в источнике,1
+73,Becca,Arryn,,,False,Не указан в источнике,1
+74,Becca the Baker,Без принадлежности,299,3,True,Не указан в источнике,1
+75,Bedwyck,Night's Watch,,,False,Не указан в источнике,3
+76,Belaquo,Без принадлежности,,,False,Не указан в источнике,1
+77,Bella,Без принадлежности,,,False,Не указан в источнике,1
+78,Bellegere Otherys (courtesan),Без принадлежности,,,False,Не указан в источнике,1
+79,Bellonara Otherys,Без принадлежности,,,False,Не указан в источнике,1
+80,Belwas,Targaryen,,,False,Не указан в источнике,3
+81,Ben,Без принадлежности,,,False,Не указан в источнике,1
+82,Ben Bones,Без принадлежности,,,False,Не указан в источнике,1
+83,Ben Plumm,Без принадлежности,,,False,Не указан в источнике,2
+84,Benedar Belmore,Arryn,,,False,Не указан в источнике,1
+85,Benfred Tallhart,Stark,299,2,True,Не указан в источнике,1
+86,Benfrey Frey,Без принадлежности,299,5,True,Не указан в источнике,1
+87,Benjen Stark,Night's Watch,298,1,True,Не указан в источнике,1
+88,Bennet,Без принадлежности,300,4,True,Не указан в источнике,1
+89,Beric Dondarrion,Без принадлежности,300,4,True,Не указан в источнике,2
+90,Bessa (Winterfell),Stark,,,False,Не указан в источнике,1
+91,Beth Cassel,Stark,,,False,Не указан в источнике,2
+92,Bhakaz zo Loraq,Без принадлежности,,,False,Не указан в источнике,1
+93,Big Boil,Wildling,,,False,Не указан в источнике,1
+94,Big Walder Frey,Без принадлежности,,,False,Не указан в источнике,3
+95,Biter,Без принадлежности,300,4,True,Не указан в источнике,2
+96,Black Bernarr,Night's Watch,,,False,Не указан в источнике,2
+97,Black Walder Frey,Без принадлежности,,,False,Не указан в источнике,1
+98,Blane,Night's Watch,,,False,Не указан в источнике,1
+99,Bloodbeard,Без принадлежности,,,False,Не указан в источнике,1
+100,Blue Bard,Tyrell,,,False,Не указан в источнике,1
+101,Bonifer Hasty,Lannister,,,False,Не указан в источнике,2
+102,Borcas,Night's Watch,,,False,Не указан в источнике,1
+103,Boremund Harlaw,Greyjoy,,,False,Не указан в источнике,1
+104,Boros Blount,Baratheon,,,False,Не указан в источнике,5
+105,Borroq,Wildling,,,False,Не указан в источнике,1
+106,Bowen Marsh,Night's Watch,,,False,Не указан в источнике,3
+107,Bran Stark,Stark,,,False,Не указан в источнике,4
+108,Brandon Norrey,Stark,,,False,Не указан в источнике,1
+109,Brenett,Без принадлежности,,,False,Не указан в источнике,1
+110,Brienne of Tarth,Stark,,,False,Не указан в источнике,4
+111,Bronn,Lannister,,,False,Не указан в источнике,3
+112,Brown Bernarr,Night's Watch,299,3,True,Не указан в источнике,2
+113,Brusco,Без принадлежности,,,False,Не указан в источнике,2
+114,Bryan Fossoway,Baratheon,299,2,True,Не указан в источнике,2
+115,Bryce Caron,Baratheon,299,2,True,Не указан в источнике,2
+116,Bryen,Без принадлежности,,,False,Не указан в источнике,1
+117,Bryen Farring,Baratheon,300,5,True,Не указан в источнике,2
+118,Brynden Rivers,Targaryen,,,False,Не указан в источнике,1
+119,Brynden Tully,Tully,,,False,Не указан в источнике,4
+120,Burton Crakehall,Lannister,299,2,True,Не указан в источнике,2
+121,Butterbumps,Tyrell,,,False,Не указан в источнике,1
+122,Byam Flint,Night's Watch,299,3,True,Не указан в источнике,1
+123,Byan Votyris,Без принадлежности,,,False,Не указан в источнике,1
+124,Byron,Arryn,,,False,Не указан в источнике,1
+125,Cadwyn,Lannister,,,False,Не указан в источнике,1
+126,Caleotte,Martell,,,False,Не указан в источнике,2
+127,Catelyn Tully,Stark,299,3,True,Не указан в источнике,3
+128,Cayn,Stark,298,1,True,Не указан в источнике,1
+129,Cellador,Night's Watch,,,False,Не указан в источнике,3
+130,Cersei Frey,Без принадлежности,,,False,Не указан в источнике,1
+131,Cersei Lannister,Lannister,,,False,Не указан в источнике,5
+132,Chataya,Без принадлежности,,,False,Не указан в источнике,1
+133,Chayle,Stark,299,2,True,Не указан в источнике,2
+134,Chella,Lannister,,,False,Не указан в источнике,3
+135,Chett,Night's Watch,299,3,True,Не указан в источнике,3
+136,Chiggen,Lannister,298,1,True,Не указан в источнике,1
+137,Chiswyck,Без принадлежности,299,2,True,Не указан в источнике,1
+138,Clayton Suggs,Baratheon,,,False,Не указан в источнике,1
+139,Clement Piper,Tully,,,False,Не указан в источнике,1
+140,Cleos Frey,Без принадлежности,299,3,True,Не указан в источнике,2
+141,Cley Cerwyn,Stark,299,2,True,Не указан в источнике,1
+142,Clubfoot Karl,Night's Watch,300,5,True,Не указан в источнике,2
+143,Clydas,Night's Watch,,,False,Не указан в источнике,4
+144,Cohollo,Без принадлежности,298,1,True,Не указан в источнике,1
+145,Coldhands,Без принадлежности,,,False,Не указан в источнике,2
+146,Colemon,Arryn,,,False,Не указан в источнике,3
+147,Colen of Greenpools,Baratheon,,,False,Не указан в источнике,1
+148,Conn,Lannister,298,1,True,Не указан в источнике,1
+149,Conwy,Night's Watch,,,False,Не указан в источнике,1
+150,Corliss Penny,Baratheon,,,False,Не указан в источнике,1
+151,Cortnay Penrose,Baratheon,299,2,True,Не указан в источнике,1
+152,Cotter Pyke,Night's Watch,,,False,Не указан в источнике,1
+153,Cragorn,Greyjoy,300,4,True,Не указан в источнике,1
+154,Craster,Без принадлежности,299,3,True,Не указан в источнике,2
+155,Cregan Karstark,Stark,,,False,Не указан в источнике,1
+156,Creighton Longbough,Без принадлежности,,,False,Не указан в источнике,1
+157,Cressen,Baratheon,299,1,True,Не указан в источнике,1
+158,Cuger,Night's Watch,,,False,Не указан в источнике,1
+159,Cutjack,Без принадлежности,,,False,Не указан в источнике,1
+160,Daario Naharis,Targaryen,,,False,Не указан в источнике,2
+161,Dacey Mormont,Stark,299,3,True,Не указан в источнике,2
+162,Daemon Sand,Martell,,,False,Не указан в источнике,2
+163,Daenerys Targaryen,Targaryen,,,False,Не указан в источнике,4
+164,Dagon Codd,Greyjoy,300,5,True,Не указан в источнике,1
+165,Dagmer,Greyjoy,,,False,Не указан в источнике,1
+166,Dalbridge,Night's Watch,299,2,True,Не указан в источнике,1
+167,Dale Seaworth,Baratheon,299,2,True,Не указан в источнике,1
+168,Dalla,Wildling,300,3,True,Не указан в источнике,1
+169,Dalla (Dragonstone),Baratheon,,,False,Не указан в источнике,1
+170,Damon Dance-for-Me,Без принадлежности,,,False,Не указан в источнике,1
+171,Damon Vypren,Без принадлежности,,,False,Не указан в источнике,1
+172,Dancy,Без принадлежности,,,False,Не указан в источнике,1
+173,Danwell Frey,Без принадлежности,,,False,Не указан в источнике,4
+174,Dareon,Night's Watch,300,4,True,Не указан в источнике,2
+175,Daryn Hornwood,Stark,298,1,True,Не указан в источнике,1
+176,Daven Lannister,Lannister,,,False,Не указан в источнике,1
+177,Davos Seaworth,Baratheon,,,False,Не указан в источнике,3
+178,Del,Wildling,299,3,True,Не указан в источнике,1
+179,Delp,Tully,299,3,True,Не указан в источнике,2
+180,Denys Drumm,Greyjoy,,,False,Не указан в источнике,1
+181,Denys Mallister,Night's Watch,,,False,Не указан в источнике,1
+182,Dermot,Baratheon,,,False,Не указан в источнике,2
+183,Desmond,Stark,298,1,True,Не указан в источнике,1
+184,Desmond Grell,Tully,,,False,Не указан в источнике,3
+185,Devan Seaworth,Baratheon,,,False,Не указан в источнике,3
+186,Deziel Dalt,Martell,,,False,Не указан в источнике,2
+187,Dhazzar,Без принадлежности,,,False,Не указан в источнике,1
+188,Dick Crabb,Без принадлежности,300,4,True,Не указан в источнике,1
+189,Dick Follard,Night's Watch,299,3,True,Не указан в источнике,1
+190,Dickon Manwoody,Martell,,,False,Не указан в источнике,1
+191,Dirk,Night's Watch,300,5,True,Не указан в источнике,2
+192,Dobber,Без принадлежности,299,2,True,Не указан в источнике,1
+193,Donal Noye,Night's Watch,300,3,True,Не указан в источнике,3
+194,Donella Hornwood,Stark,299,2,True,Не указан в источнике,1
+195,Donnel Drumm,Greyjoy,,,False,Не указан в источнике,1
+196,Donnel Haigh,Без принадлежности,,,False,Не указан в источнике,1
+197,Donnel Hill,Night's Watch,,,False,Не указан в источнике,2
+198,Donnel Locke,Stark,299,3,True,Не указан в источнике,2
+199,Donnel Waynwood,Tully,,,False,Не указан в источнике,1
+200,Donnis,Stark,,,False,Не указан в источнике,1
+201,Dontos Hollard,Без принадлежности,300,3,True,Не указан в источнике,3
+202,Donyse,Без принадлежности,,,False,Не указан в источнике,1
+203,Doran Martell,Martell,,,False,Не указан в источнике,2
+204,Doreah,Targaryen,299,2,True,Не указан в источнике,2
+205,Dornish Dilly,Night's Watch,299,3,True,Не указан в источнике,1
+206,Draqaz,Без принадлежности,,,False,Не указан в источнике,1
+207,Drennan,Greyjoy,299,2,True,Не указан в источнике,1
+208,Drogo,Targaryen,298,1,True,Не указан в источнике,1
+209,Dudley,Stark,299,3,True,Не указан в источнике,1
+210,Dunsen,Без принадлежности,,,False,Не указан в источнике,1
+211,Dunstan Drumm,Greyjoy,,,False,Не указан в источнике,1
+212,Duram Bar Emmon,Baratheon,,,False,Не указан в источнике,1
+213,Dykk Harlaw,Greyjoy,299,2,True,Не указан в источнике,1
+214,Dywen,Night's Watch,,,False,Не указан в источнике,4
+215,Easy,Night's Watch,300,3,True,Не указан в источнике,1
+216,Ebben,Night's Watch,299,2,True,Не указан в источнике,1
+217,Eddard Karstark,Stark,298,1,True,Не указан в источнике,1
+218,Eddard Stark,Stark,299,1,True,Не указан в источнике,1
+219,Eddison Tollett,Night's Watch,,,False,Не указан в источнике,4
+220,Edmure Tully,Tully,,,False,Не указан в источнике,4
+221,Edric Dayne,Без принадлежности,,,False,Не указан в источнике,1
+222,Edric Storm,Baratheon,,,False,Не указан в источнике,1
+223,Edwyn Frey,Без принадлежности,,,False,Не указан в источнике,2
+224,Eggon,Без принадлежности,,,False,Не указан в источнике,1
+225,Elder Brother,Без принадлежности,,,False,Не указан в источнике,1
+226,Eldred Codd,Greyjoy,,,False,Не указан в источнике,1
+227,Eleyna Westerling,Stark,,,False,Не указан в источнике,2
+228,Elinor Tyrell,Tyrell,,,False,Не указан в источнике,2
+229,Ellaria Sand,Martell,,,False,Не указан в источнике,2
+230,Elmar Frey,Без принадлежности,,,False,Не указан в источнике,3
+231,Elyas Willum,Baratheon,,,False,Не указан в источнике,1
+232,Emmon Cuy,Baratheon,299,2,True,Не указан в источнике,1
+233,Emmon Frey,Lannister,,,False,Не указан в источнике,2
+234,Emmond,Greyjoy,,,False,Не указан в источнике,1
+235,Emrick,Night's Watch,,,False,Не указан в источнике,2
+236,Endehar,Greyjoy,,,False,Не указан в источнике,1
+237,Elwood,Tully,299,3,True,Не указан в источнике,1
+238,Endrew Tarth,Night's Watch,299,3,True,Не указан в источнике,2
+239,Enger,Tully,,,False,Не указан в источнике,1
+240,Eon Hunter,Arryn,300,3,True,Не указан в источнике,2
+241,Erik Ironmaker,Greyjoy,,,False,Не указан в источнике,1
+242,Ermesande Hayford,Без принадлежности,,,False,Не указан в источнике,3
+243,Eroeh,Targaryen,298,1,True,Не указан в источнике,1
+244,Erreck,Без принадлежности,,,False,Не указан в источнике,1
+245,Erryk (Guard),Tyrell,,,False,Не указан в источнике,2
+246,Esgred,Greyjoy,,,False,Не указан в источнике,1
+247,Ezzara,Targaryen,,,False,Не указан в источнике,1
+248,Falia Flowers,Greyjoy,,,False,Не указан в источнике,1
+249,Falyse Stokeworth,Lannister,300,5,True,Не указан в источнике,2
+250,Farlen,Stark,299,2,True,Не указан в источнике,1
+251,Fat Walda Frey,Без принадлежности,,,False,Не указан в источнике,2
+252,Flement Brax,Lannister,,,False,Не указан в источнике,3
+253,Fletcher Will,Без принадлежности,299,3,True,Не указан в источнике,1
+254,Fogo,Без принадлежности,298,1,True,Не указан в источнике,1
+255,Forley Prester,Lannister,,,False,Не указан в источнике,1
+256,Fornio,Night's Watch,,,False,Не указан в источнике,1
+257,Frenken,Lannister,,,False,Не указан в источнике,2
+258,Frenya,Wildling,300,5,True,Не указан в источнике,1
+259,Frynne,Martell,,,False,Не указан в источнике,1
+260,Gage,Stark,,,False,Не указан в источнике,1
+261,Galazza Galare,Без принадлежности,,,False,Не указан в источнике,1
+262,Galbart Glover,Stark,,,False,Не указан в источнике,2
+263,Gared,Night's Watch,297,1,True,Не указан в источнике,1
+264,Garin (Orphan),Martell,,,False,Не указан в источнике,1
+265,Gariss,Stark,,,False,Не указан в источнике,1
+266,Garlan Tyrell,Tyrell,,,False,Не указан в источнике,3
+267,Garrett Paege,Lannister,,,False,Не указан в источнике,1
+268,Garse Goodbrook,Без принадлежности,299,3,True,Не указан в источнике,1
+269,Garth Greyfeather,Night's Watch,300,5,True,Не указан в источнике,2
+270,Garth of Greenaway,Night's Watch,300,5,True,Не указан в источнике,2
+271,Garth of Oldtown,Night's Watch,299,3,True,Не указан в источнике,1
+272,Gawen Westerling,Stark,,,False,Не указан в источнике,1
+273,Gelmarr,Greyjoy,299,2,True,Не указан в источнике,1
+274,Gendry,Без принадлежности,,,False,Не указан в источнике,4
+275,Genna Lannister,Lannister,,,False,Не указан в источнике,1
+276,Gerald Gower,Baratheon,,,False,Не указан в источнике,1
+277,Gerold Dayne,Martell,,,False,Не указан в источнике,1
+278,Gerren,Без принадлежности,299,2,True,Не указан в источнике,1
+279,Gerris Drinkwater,Martell,,,False,Не указан в источнике,1
+280,Gevin Harlaw,Greyjoy,299,2,True,Не указан в источнике,1
+281,Ghael,Без принадлежности,,,False,Не указан в источнике,2
+282,Ghost of High Heart,Без принадлежности,,,False,Не указан в источнике,1
+283,Gillam,Без принадлежности,,,False,Не указан в источнике,1
+284,Gilly,Wildling,,,False,Не указан в источнике,4
+285,Gilwood Hunter,Arryn,,,False,Не указан в источнике,1
+286,Gladden Wylde,Stark,298,1,True,Не указан в источнике,1
+287,Glendon Hewett,Night's Watch,,,False,Не указан в источнике,1
+288,Goady,Night's Watch,,,False,Не указан в источнике,1
+289,Godric Borrell,Без принадлежности,,,False,Не указан в источнике,1
+290,Godry Farring,Baratheon,,,False,Не указан в источнике,1
+291,Godwyn,Lannister,,,False,Не указан в источнике,1
+292,Goghor,Без принадлежности,,,False,Не указан в источнике,1
+293,Gormond Goodbrother,Greyjoy,,,False,Не указан в источнике,1
+294,Gorold Goodbrother,Greyjoy,,,False,Не указан в источнике,1
+295,Gran Goodbrother,Greyjoy,,,False,Не указан в источнике,1
+296,Grazdan,Без принадлежности,299,3,True,Не указан в источнике,1
+297,Grazdan mo Eraz,Без принадлежности,,,False,Не указан в источнике,1
+298,Grazdan mo Ullhor,Без принадлежности,299,3,True,Не указан в источнике,1
+299,Grazdan zo Galare,Без принадлежности,,,False,Не указан в источнике,1
+300,Grazdar zo Galare,Без принадлежности,,,False,Не указан в источнике,1
+301,Gregor Clegane,Lannister,300,4,True,Не указан в источнике,3
+302,Grenn,Night's Watch,,,False,Не указан в источнике,5
+303,Grey Worm,Targaryen,,,False,Не указан в источнике,2
+304,Greydon Goodbrother,Greyjoy,,,False,Не указан в источнике,1
+305,Grigg,Wildling,,,False,Не указан в источнике,1
+306,Grisel,Без принадлежности,,,False,Не указан в источнике,1
+307,Groleo,Targaryen,300,5,True,Не указан в источнике,2
+308,Grubbs,Night's Watch,300,5,True,Не указан в источнике,2
+309,Grunt,Без принадлежности,,,False,Не указан в источнике,1
+310,Gueren,Night's Watch,,,False,Не указан в источнике,1
+311,Guncer Sunglass,Baratheon,299,3,True,Не указан в источнике,2
+312,Guyard Morrigen,Baratheon,299,2,True,Не указан в источнике,1
+313,Gwin Goodbrother,Greyjoy,,,False,Не указан в источнике,1
+314,Gylbert Farwynd,Greyjoy,,,False,Не указан в источнике,1
+315,Gyles Farwynd,Greyjoy,,,False,Не указан в источнике,1
+316,Gyles Grafton,Arryn,,,False,Не указан в источнике,1
+317,Gyles Rosby,Lannister,300,4,True,Не указан в источнике,4
+318,Gynir,Greyjoy,299,2,True,Не указан в источнике,1
+319,Gysella Goodbrother,Greyjoy,,,False,Не указан в источнике,1
+320,Haggo,Без принадлежности,298,1,True,Не указан в источнике,1
+321,Hairy Hal,Night's Watch,300,5,True,Не указан в источнике,3
+322,Hake,Night's Watch,299,3,True,Не указан в источнике,3
+323,Halder,Night's Watch,,,False,Не указан в источнике,2
+324,Haldon,Targaryen,,,False,Не указан в источнике,1
+325,Hali,Wildling,298,1,True,Не указан в источнике,1
+326,Hallis Mollen,Stark,,,False,Не указан в источнике,2
+327,Hallyne,Lannister,,,False,Не указан в источнике,2
+328,Halys Hornwood,Stark,298,1,True,Не указан в источнике,1
+329,Hamish the Harper,Без принадлежности,300,5,True,Не указан в источнике,2
+330,Hareth (Mole's Town),Night's Watch,,,False,Не указан в источнике,2
+331,Harghaz,Без принадлежности,300,5,True,Не указан в источнике,1
+332,Harma,Wildling,300,3,True,Не указан в источнике,1
+333,Harmund Sharp,Greyjoy,,,False,Не указан в источнике,1
+334,Harmune,Night's Watch,,,False,Не указан в источнике,1
+335,Harra,Без принадлежности,299,2,True,Не указан в источнике,1
+336,Harrag Sharp,Greyjoy,299,5,True,Не указан в источнике,2
+337,Harras Harlaw,Greyjoy,,,False,Не указан в источнике,1
+338,Harwood Fell,Baratheon,300,5,True,Не указан в источнике,1
+339,Hazzea,Без принадлежности,300,5,True,Не указан в источнике,1
+340,Harrion Karstark,Stark,,,False,Не указан в источнике,2
+341,Harry Strickland,Без принадлежности,,,False,Не указан в источнике,1
+342,Harwin,Stark,,,False,Не указан в источнике,3
+343,Harwood Stout,Stark,,,False,Не указан в источнике,1
+344,Harys Haigh,Без принадлежности,,,False,Не указан в источнике,2
+345,Harys Swyft,Lannister,,,False,Не указан в источнике,5
+346,Helman Tallhart,Stark,299,3,True,Не указан в источнике,2
+347,Henly (Maester),Без принадлежности,,,False,Не указан в источнике,1
+348,Heward,Stark,298,1,True,Не указан в источнике,1
+349,High Sparrow,Без принадлежности,,,False,Не указан в источнике,2
+350,Hobb,Night's Watch,,,False,Не указан в источнике,3
+351,Hobber Redwyne,Tyrell,,,False,Не указан в источнике,4
+352,Hod,Без принадлежности,,,False,Не указан в источнике,1
+353,Hodor,Stark,,,False,Не указан в источнике,4
+354,Holger,Без принадлежности,,,False,Не указан в источнике,1
+355,Holly,Wildling,300,5,True,Не указан в источнике,1
+356,Hop-Robin,Night's Watch,,,False,Не указан в источнике,2
+357,Horas Redwyne,Tyrell,,,False,Не указан в источнике,3
+358,Horton Redfort,Arryn,,,False,Не указан в источнике,1
+359,Hosteen Frey,Без принадлежности,,,False,Не указан в источнике,4
+360,Hoster Tully,Tully,299,3,True,Не указан в источнике,3
+361,Hot Pie,Без принадлежности,,,False,Не указан в источнике,2
+362,Hother Umber,Stark,,,False,Не указан в источнике,2
+363,Howd Wanderer,Wildling,,,False,Не указан в источнике,1
+364,Hubard Rambton,Baratheon,299,5,True,Не указан в источнике,1
+365,Hugh,Arryn,298,1,True,Не указан в источнике,1
+366,Hugo Vance,Tully,,,False,Не указан в источнике,1
+367,Hullen,Stark,298,1,True,Не указан в источнике,1
+368,Humfrey Swyft,Lannister,,,False,Не указан в источнике,1
+369,Husband,Без принадлежности,,,False,Не указан в источнике,1
+370,Hyle Hunt,Без принадлежности,300,4,True,Не указан в источнике,1
+371,Iggo,Без принадлежности,299,3,True,Не указан в источнике,1
+372,Illyrio Mopatis,Targaryen,,,False,Не указан в источнике,2
+373,Ilyn Payne,Lannister,,,False,Не указан в источнике,4
+374,Imry Florent,Baratheon,299,3,True,Не указан в источнике,2
+375,Iron Emmett,Night's Watch,,,False,Не указан в источнике,2
+376,Irri,Targaryen,,,False,Не указан в источнике,4
+377,Ithoke,Без принадлежности,,,False,Не указан в источнике,1
+378,Jacelyn Bywater,Lannister,299,2,True,Не указан в источнике,1
+379,Jack Bulwer,Night's Watch,300,5,True,Не указан в источнике,3
+380,Jack-Be-Lucky,Без принадлежности,,,False,Не указан в источнике,2
+381,Jacks,Stark,,,False,Не указан в источнике,2
+382,Jaggot,Без принадлежности,,,False,Не указан в источнике,1
+383,Jaime Lannister,Lannister,,,False,Не указан в источнике,5
+384,Jalabhar Xho,Без принадлежности,,,False,Не указан в источнике,4
+385,Janna Tyrell,Tyrell,,,False,Не указан в источнике,2
+386,Janos Slynt,Без принадлежности,300,5,True,Не указан в источнике,4
+387,Jaqen H'ghar,Без принадлежности,,,False,Не указан в источнике,2
+388,Jared Frey,Без принадлежности,300,5,True,Не указан в источнике,3
+389,Jaremy Rykker,Night's Watch,298,5,True,Не указан в источнике,1
+390,Jarl,Wildling,299,3,True,Не указан в источнике,1
+391,Jarman Buckwell,Night's Watch,300,5,True,Не указан в источнике,2
+392,Jason Mallister,Stark,,,False,Не указан в источнике,2
+393,Jate,Lannister,,4,True,Не указан в источнике,1
+394,Jate Blackberry,Baratheon,,3,True,Не указан в источнике,1
+395,Jeor Mormont,Night's Watch,299,3,True,Не указан в источнике,3
+396,Jeren,Night's Watch,,,False,Не указан в источнике,1
+397,Jeyne Poole,Stark,,,False,Не указан в источнике,3
+398,Jeyne Westerling,Stark,,,False,Не указан в источнике,2
+399,Jhaqo,Без принадлежности,,,False,Не указан в источнике,2
+400,Jhezane,Без принадлежности,,,False,Не указан в источнике,1
+401,Jhiqui,Targaryen,,,False,Не указан в источнике,4
+402,Jhogo,Targaryen,,,False,Не указан в источнике,4
+403,Jocelyn Swyft,Lannister,,,False,Не указан в источнике,2
+404,Jodge,Lannister,,,False,Не указан в источнике,1
+405,Jojen Reed,Stark,,,False,Не указан в источнике,3
+406,Jommy,Baratheon,,,False,Не указан в источнике,1
+407,Jon Bettley,Lannister,,,False,Не указан в источнике,1
+408,Jon Connington,Targaryen,,,False,Не указан в источнике,1
+409,Jon Fossoway,Baratheon,,,False,Не указан в источнике,1
+410,Jon Snow,Night's Watch,,,False,Не указан в источнике,5
+411,Jon Umber (Greatjon),Stark,,,False,Не указан в источнике,3
+412,Joffrey Baratheon,Lannister,300,3,True,Не указан в источнике,3
+413,Jon Umber (Smalljon),Stark,299,3,True,Не указан в источнике,2
+414,Jonelle Cerwyn,Stark,,,False,Не указан в источнике,1
+415,Jonos Bracken,Tully,,,False,Не указан в источнике,3
+416,Jorah Mormont,Targaryen,,,False,Не указан в источнике,4
+417,Jory Cassel,Stark,298,1,True,Не указан в источнике,1
+418,Joseran,Greyjoy,,,False,Не указан в источнике,1
+419,Joseth,Stark,,,False,Не указан в источнике,2
+420,Josmyn Peckledon,Lannister,,,False,Не указан в источнике,4
+421,Joss,Без принадлежности,,,False,Не указан в источнике,1
+422,Joss Stilwood,Lannister,,,False,Не указан в источнике,1
+423,Josua Willum,Baratheon,,,False,Не указан в источнике,1
+424,Jothos Slynt,Lannister,,,False,Не указан в источнике,1
+425,Joyeuse Erenford,Без принадлежности,,,False,Не указан в источнике,2
+426,Justin Massey,Baratheon,,,False,Не указан в источнике,1
+427,Jyck,Lannister,298,1,True,Не указан в источнике,1
+428,Jynessa Blackmont,Martell,,,False,Не указан в источнике,1
+429,Karyl Vance,Tully,,,False,Не указан в источнике,3
+430,Kedge Whiteye,Night's Watch,,,False,Не указан в источнике,3
+431,Kella,Без принадлежности,,,False,Не указан в источнике,1
+432,Kennos of Kayce,Lannister,,,False,Не указан в источнике,3
+433,Ketter,Night's Watch,,,False,Не указан в источнике,1
+434,Kenned,Greyjoy,299,2,True,Не указан в источнике,1
+435,Kerwin,Tyrell,300,5,True,Не указан в источнике,2
+436,Kevan Lannister,Lannister,300,5,True,Не указан в источнике,5
+437,Kezmya,Без принадлежности,,,False,Не указан в источнике,1
+438,Khorane Sathmantes,Без принадлежности,,,False,Не указан в источнике,1
+439,Khrazz,Без принадлежности,300,5,True,Не указан в источнике,1
+440,Kindly man,Без принадлежности,,,False,Не указан в источнике,2
+441,Kojja Mo,Без принадлежности,,,False,Не указан в источнике,1
+442,Koss,Night's Watch,299,2,True,Не указан в источнике,1
+443,Kraznys mo Nakloz,Без принадлежности,299,3,True,Не указан в источнике,1
+444,Kromm,Greyjoy,299,2,True,Не указан в источнике,1
+445,Kurleket,Без принадлежности,298,1,True,Не указан в источнике,1
+446,Kurz,Night's Watch,299,2,True,Не указан в источнике,1
+447,Kyle (Banners),Без принадлежности,299,3,True,Не указан в источнике,1
+448,Kyra,Stark,300,5,True,Не указан в источнике,3
+449,Lady of the Leaves,Без принадлежности,,,False,Не указан в источнике,1
+450,Lambert Turnberry,Lannister,,,False,Не указан в источнике,1
+451,Lamprey,Baratheon,,,False,Не указан в источнике,1
+452,Lancel Lannister,Lannister,,,False,Не указан в источнике,5
+453,Lanna (Happy Port),Без принадлежности,,,False,Не указан в источнике,1
+454,Lark,Night's Watch,299,3,True,Не указан в источнике,2
+455,Larra Blackmont,Martell,,,False,Не указан в источнике,1
+456,Larraq,Targaryen,,,False,Не указан в источнике,1
+457,Leathers,Night's Watch,,,False,Не указан в источнике,1
+458,Left Hand Lew,Night's Watch,,,False,Не указан в источнике,2
+459,Lem,Без принадлежности,,,False,Не указан в источнике,2
+460,Lennocks,Без принадлежности,,,False,Не указан в источнике,1
+461,Lenwood Tawney,Greyjoy,,,False,Не указан в источнике,1
+462,Leo Lefford,Lannister,299,2,True,Не указан в источнике,2
+463,Leo Tyrell,Tyrell,,,False,Не указан в источнике,1
+464,Leobald Tallhart,Stark,299,2,True,Не указан в источнике,1
+465,Leona Woolfield,Stark,,,False,Не указан в источнике,1
+466,Leonette Fossoway,Tyrell,,,False,Не указан в источнике,1
+467,Lew,Stark,,,False,Не указан в источнике,1
+468,Lewis Lanster,Без принадлежности,,,False,Не указан в источнике,1
+469,Lewys Lydden,Lannister,,,False,Не указан в источнике,2
+470,Lewys Piper,Lannister,,,False,Не указан в источнике,1
+471,Lharys,Stark,298,1,True,Не указан в источнике,1
+472,Little Walder Frey,Без принадлежности,300,5,True,Не указан в источнике,3
+473,Lollys Stokeworth,Lannister,,,False,Не указан в источнике,2
+474,Lommy,Night's Watch,299,2,True,Не указан в источнике,1
+475,Loras Tyrell,Tyrell,,,False,Не указан в источнике,4
+476,Lorcas,Без принадлежности,,,False,Не указан в источнике,1
+477,Lord of Bones,Wildling,300,5,True,Не указан в источнике,3
+478,Lorent Caswell,Baratheon,,,False,Не указан в источнике,1
+479,Lorren,Greyjoy,299,2,True,Не указан в источнике,1
+480,Lothar Frey,Без принадлежности,,,False,Не указан в источнике,1
+481,Lothor Brune,Без принадлежности,,,False,Не указан в источнике,4
+482,Lucan,Без принадлежности,299,2,True,Не указан в источнике,1
+483,Lucas Blackwood,Tully,299,3,True,Не указан в источнике,2
+484,Lucas Codd,Greyjoy,,,False,Не указан в источнике,1
+485,Lucias Vypren,Без принадлежности,,,False,Не указан в источнике,1
+486,Luco Prestayn,Без принадлежности,,,False,Не указан в источнике,1
+487,Luke of Longtown,Night's Watch,,,False,Не указан в источнике,1
+488,Luton,Без принадлежности,300,5,True,Не указан в источнике,1
+489,Luwin,Stark,299,2,True,Не указан в источнике,2
+490,Lyle Crakehall,Lannister,,,False,Не указан в источнике,1
+491,Lyman Darry,Tully,299,3,True,Не указан в источнике,2
+492,Lymond Goodbrook,Tully,,,False,Не указан в источнике,1
+493,Lymond Lychester,Tully,,,False,Не указан в источнике,1
+494,Lyn Corbray,Arryn,,,False,Не указан в источнике,2
+495,Lyonel,Без принадлежности,,,False,Не указан в источнике,1
+496,Lysa Tully,Arryn,300,3,True,Не указан в источнике,2
+497,Lysono Maar,Без принадлежности,,,False,Не указан в источнике,1
+498,Mace Tyrell,Tyrell,,,False,Не указан в источнике,4
+499,Mad Huntsman,Без принадлежности,,,False,Не указан в источнике,1
+500,Maege Mormont,Stark,,,False,Не указан в источнике,2
+501,Maerie (Goodwife),Без принадлежности,299,3,True,Не указан в источнике,1
+502,Maerie (Whore),Без принадлежности,299,3,True,Не указан в источнике,1
+503,Mag Mar Tun Doh Weg,Wildling,300,3,True,Не указан в источнике,1
+504,Mago,Без принадлежности,,,False,Не указан в источнике,1
+505,Mallador Locke,Night's Watch,299,5,True,Не указан в источнике,2
+506,Malliard,Lannister,,,False,Не указан в источнике,1
+507,Mallor,Lannister,,,False,Не указан в источнике,1
+508,Mance Rayder,Wildling,,,False,Не указан в источнике,2
+509,Mandon Moore,Baratheon,299,2,True,Не указан в источнике,2
+510,Maric Seaworth,Baratheon,299,2,True,Не указан в источнике,1
+511,Marei,Без принадлежности,,,False,Не указан в источнике,1
+512,Margaery Tyrell,Tyrell,,,False,Не указан в источнике,3
+513,Marillion,Arryn,300,4,True,Не указан в источнике,3
+514,Maris,Wildling,,,False,Не указан в источнике,1
+515,Marissa Frey,Без принадлежности,,,False,Не указан в источнике,2
+516,Mariya Darry,Без принадлежности,,,False,Не указан в источнике,1
+517,Mark Mullendore,Tully,,,False,Не указан в источнике,1
+518,Marlon Manderly,Stark,,,False,Не указан в источнике,1
+519,Maron Volmark,Greyjoy,,,False,Не указан в источнике,1
+520,Marq Piper,Tully,,,False,Не указан в источнике,2
+521,Martyn Rivers,Без принадлежности,,,False,Не указан в источнике,3
+522,Marwyn,Без принадлежности,,,False,Не указан в источнике,1
+523,Marwyn Belmore,Arryn,,,False,Не указан в источнике,1
+524,Masha Heddle,Tully,298,1,True,Не указан в источнике,1
+525,Maslyn,Night's Watch,299,3,True,Не указан в источнике,1
+526,Mathis Rowan,Lannister,,,False,Не указан в источнике,3
+527,Mathos Mallarawan,Без принадлежности,,,False,Не указан в источнике,1
+528,Matrice,Baratheon,,,False,Не указан в источнике,1
+529,Matthos Seaworth,Baratheon,299,2,True,Не указан в источнике,1
+530,Matthar,Night's Watch,,,False,Не указан в источнике,1
+531,Mawney,Night's Watch,300,5,True,Не указан в источнике,2
+532,Mebble,Без принадлежности,,,False,Не указан в источнике,1
+533,Medger Cerwyn,Stark,299,2,True,Не указан в источнике,2
+534,Meera Reed,Stark,,,False,Не указан в источнике,3
+535,Megga Tyrell,Tyrell,,,False,Не указан в источнике,2
+536,Meha,Wildling,,,False,Не указан в источнике,1
+537,Mela,Arryn,,,False,Не указан в источнике,1
+538,Meldred Merlyn,Greyjoy,,,False,Не указан в источнике,1
+539,Meliana,Stark,,,False,Не указан в источнике,1
+540,Melisandre,Baratheon,,,False,Не указан в источнике,3
+541,Mellei,Martell,,,False,Не указан в источнике,1
+542,Melly,Без принадлежности,,,False,Не указан в источнике,1
+543,Meredyth Crane,Tyrell,,,False,Не указан в источнике,2
+544,Meribald,Без принадлежности,,,False,Не указан в источнике,1
+545,Merlon Crakehall,Lannister,,,False,Не указан в источнике,1
+546,Mero,Без принадлежности,299,3,True,Не указан в источнике,1
+547,Merrett Frey,Без принадлежности,300,3,True,Не указан в источнике,2
+548,Meryn Trant,Lannister,,,False,Не указан в источнике,5
+549,Mezzara,Без принадлежности,,,False,Не указан в источнике,1
+550,Mikken,Stark,299,2,True,Не указан в источнике,2
+551,Miklaz,Без принадлежности,,,False,Не указан в источнике,1
+552,Mirri Maz Duur,Без принадлежности,299,1,True,Не указан в источнике,1
+553,Missandei,Targaryen,,,False,Не указан в источнике,2
+554,Mohor,Без принадлежности,298,1,True,Не указан в источнике,1
+555,Mollander,Без принадлежности,,,False,Не указан в источнике,1
+556,Monford Velaryon,Baratheon,299,3,True,Не указан в источнике,1
+557,Monster,Wildling,,,False,Не указан в источнике,3
+558,Moon Boy,Baratheon,,,False,Не указан в источнике,4
+559,Moqorro,Greyjoy,,,False,Не указан в источнике,1
+560,Mord,Arryn,,,False,Не указан в источнике,2
+561,Mordane,Stark,298,1,True,Не указан в источнике,1
+562,Moreo Tumitis,Без принадлежности,,,False,Не указан в источнике,1
+563,Morgarth,Без принадлежности,,,False,Не указан в источнике,1
+564,Morna White Mask,Wildling,,,False,Не указан в источнике,1
+565,Moro,Без принадлежности,,,False,Не указан в источнике,1
+566,Morra,Martell,,,False,Не указан в источнике,1
+567,Morrec,Lannister,298,1,True,Не указан в источнике,1
+568,Morros Slynt,Lannister,,,False,Не указан в источнике,2
+569,Mors Manwoody,Martell,,,False,Не указан в источнике,1
+570,Mors Umber,Stark,,,False,Не указан в источнике,1
+571,Morton Waynwood,Arryn,,,False,Не указан в источнике,1
+572,Mudge (miller),Без принадлежности,299,3,True,Не указан в источнике,1
+573,Mully,Night's Watch,,,False,Не указан в источнике,3
+574,Munciter,Lannister,,,False,Не указан в источнике,1
+575,Murch,Night's Watch,,,False,Не указан в источнике,1
+576,Murch (Winterfell),Stark,,,False,Не указан в источнике,1
+577,Mossador,Targaryen,300,5,True,Не указан в источнике,2
+578,Murenmure,Greyjoy,,,False,Не указан в источнике,1
+579,Muttering Bill,Night's Watch,300,5,True,Не указан в источнике,2
+580,Mya Stone,Arryn,,,False,Не указан в источнике,2
+581,Mycah,Stark,298,1,True,Не указан в источнике,1
+582,Myles,Martell,,,False,Не указан в источнике,2
+583,Myles Manwoody,Martell,,,False,Не указан в источнике,1
+584,Myranda Royce,Arryn,,,False,Не указан в источнике,1
+585,Myrcella Baratheon,Lannister,,,False,Не указан в источнике,3
+586,Myria Jordayne,Martell,,,False,Не указан в источнике,2
+587,Myrtle,Wildling,300,5,True,Не указан в источнике,1
+588,Nage,Без принадлежности,,,False,Не указан в источнике,1
+589,Nan,Stark,,,False,Не указан в источнике,2
+590,Narbert,Без принадлежности,,,False,Не указан в источнике,1
+591,Nestor Royce,Arryn,,,False,Не указан в источнике,2
+592,Nolla,Без принадлежности,299,3,True,Не указан в источнике,1
+593,Norjen,Greyjoy,,,False,Не указан в источнике,1
+594,Nurse,Без принадлежности,300,5,True,Не указан в источнике,1
+595,Notch,Без принадлежности,,,False,Не указан в источнике,1
+596,Nute,Greyjoy,,,False,Не указан в источнике,1
+597,Nymella Toland,Martell,,,False,Не указан в источнике,1
+598,Nymeria Sand,Martell,,,False,Не указан в источнике,2
+599,Obara Sand,Martell,,,False,Не указан в источнике,2
+600,Oberyn Martell,Martell,300,3,True,Не указан в источнике,1
+601,Ogo,Без принадлежности,298,1,True,Не указан в источнике,1
+602,Old Henly,Night's Watch,299,3,True,Не указан в источнике,1
+603,Olenna Redwyne,Tyrell,,,False,Не указан в источнике,2
+604,Ollo Lophand,Night's Watch,300,5,True,Не указан в источнике,2
+605,Olyvar Frey,Без принадлежности,,,False,Не указан в источнике,1
+606,Ondrew Locke,Stark,,,False,Не указан в источнике,1
+607,Oppo,Без принадлежности,300,4,True,Не указан в источнике,2
+608,Orell,Wildling,299,2,True,Не указан в источнике,1
+609,Orphan Oss,Night's Watch,300,5,True,Не указан в источнике,2
+610,Orton Merryweather,Lannister,,,False,Не указан в источнике,2
+611,Osfryd Kettleblack,Lannister,,,False,Не указан в источнике,3
+612,Osha,Stark,,,False,Не указан в источнике,2
+613,Osmund Kettleblack,Lannister,,,False,Не указан в источнике,3
+614,Osney Kettleblack,Lannister,,,False,Не указан в источнике,3
+615,Ossy,Arryn,,,False,Не указан в источнике,1
+616,Oswell Kettleblack,Без принадлежности,,,False,Не указан в источнике,1
+617,Othell Yarwyck,Night's Watch,,,False,Не указан в источнике,3
+618,Ottyn Wythers,Night's Watch,299,3,True,Не указан в источнике,2
+619,Owen,Night's Watch,,,False,Не указан в источнике,2
+620,Owen Norrey,Tully,299,3,True,Не указан в источнике,1
+621,Oznak zo Pahl,Без принадлежности,299,3,True,Не указан в источнике,1
+622,Palla,Stark,,,False,Не указан в источнике,1
+623,Parmen Crane,Baratheon,,,False,Не указан в источнике,1
+624,Patchface,Baratheon,,,False,Не указан в источнике,3
+625,Pate (novice),Без принадлежности,300,4,True,Не указан в источнике,1
+626,Pate (Lancewood),Без принадлежности,299,3,True,Не указан в источнике,1
+627,Pate (Night's Watch),Night's Watch,,,False,Не указан в источнике,1
+628,Pate (Old),Без принадлежности,,,False,Не указан в источнике,1
+629,Patrek of King's Mountain,Baratheon,300,5,True,Не указан в источнике,1
+630,Patrek Mallister,Tully,,,False,Не указан в источнике,2
+631,Paxter Redwyne,Tyrell,,,False,Не указан в источнике,3
+632,Pello,Без принадлежности,,,False,Не указан в источнике,1
+633,Penny,Без принадлежности,,,False,Не указан в источнике,2
+634,Perros Blackmont,Martell,,,False,Не указан в источнике,1
+635,Perwyn Frey,Без принадлежности,,,False,Не указан в источнике,2
+636,Petyr Baelish,Без принадлежности,,,False,Не указан в источнике,4
+637,Petyr Frey,Без принадлежности,300,3,True,Не указан в источнике,1
+638,Philip Foote,Lannister,,,False,Не указан в источнике,2
+639,Pia,Без принадлежности,,,False,Не указан в источнике,2
+640,Podrick Payne,Lannister,,,False,Не указан в источнике,4
+641,Polliver,Без принадлежности,300,3,True,Не указан в источнике,2
+642,Pono,Без принадлежности,,,False,Не указан в источнике,1
+643,Porridge,Baratheon,,,False,Не указан в источнике,1
+644,Porther,Stark,299,2,True,Не указан в источнике,2
+645,Poul Pemford,Tully,299,2,True,Не указан в источнике,1
+646,Poxy Tym,Stark,299,2,True,Не указан в источнике,1
+647,Praed,Без принадлежности,299,2,True,Не указан в источнике,1
+648,Prendahl na Ghezn,Без принадлежности,299,3,True,Не указан в источнике,1
+649,Preston Greenfield,Baratheon,299,2,True,Не указан в источнике,2
+650,Pyat Pree,Без принадлежности,,,False,Не указан в источнике,1
+651,Pycelle,Lannister,300,5,True,Не указан в источнике,5
+652,Pyg,Без принадлежности,300,4,True,Не указан в источнике,2
+653,Pylos,Baratheon,,,False,Не указан в источнике,2
+654,Pypar,Night's Watch,,,False,Не указан в источнике,4
+655,Qarl Shepherd,Greyjoy,,,False,Не указан в источнике,1
+656,Qarl the Maid,Greyjoy,,,False,Не указан в источнике,3
+657,Qezza,Без принадлежности,,,False,Не указан в источнике,1
+658,Qhorin Halfhand,Night's Watch,299,2,True,Не указан в источнике,1
+659,Qotho,Без принадлежности,298,1,True,Не указан в источнике,1
+660,Quaithe,Без принадлежности,,,False,Не указан в источнике,3
+661,Quaro,Targaryen,298,1,True,Не указан в источнике,1
+662,Quellon Humble,Greyjoy,,,False,Не указан в источнике,1
+663,Quent,Stark,,,False,Не указан в источнике,1
+664,Quenten Banefort,Lannister,,,False,Не указан в источнике,1
+665,Quentyn Martell,Martell,300,5,True,Не указан в источнике,1
+666,Quhuru Mo,Без принадлежности,,,False,Не указан в источнике,2
+667,Qyburn,Lannister,,,False,Не указан в источнике,4
+668,Quort,Wildling,299,3,True,Не указан в источнике,1
+669,Qyle,Night's Watch,299,2,True,Не указан в источнике,1
+670,Rafford,Без принадлежности,,,False,Не указан в источнике,2
+671,Ragnor Pyke,Greyjoy,,,False,Не указан в источнике,1
+672,Ragwyle,Wildling,,,False,Не указан в источнике,1
+673,Rakharo,Targaryen,,,False,Не указан в источнике,4
+674,Ralf Kenning,Greyjoy,300,5,True,Не указан в источнике,2
+675,Ralf Stonehouse,Greyjoy,,,False,Не указан в источнике,1
+676,Ralf the Limper,Greyjoy,,,False,Не указан в источнике,2
+677,Ramsay Snow,Без принадлежности,,,False,Не указан в источнике,2
+678,Randa,Без принадлежности,299,3,True,Не указан в источнике,1
+679,Randyll Tarly,Tyrell,,,False,Не указан в источнике,3
+680,Rast,Night's Watch,299,3,True,Не указан в источнике,2
+681,Ravella Swann,Tully,,,False,Не указан в источнике,1
+682,Raymar Royce,Arryn,,,False,Не указан в источнике,1
+683,Raymun Darry,Targaryen,298,1,True,Не указан в источнике,1
+684,Raymund Frey,Без принадлежности,,,False,Не указан в источнике,1
+685,Raynald Westerling,Stark,299,3,True,Не указан в источнике,2
+686,Red Alyn,Night's Watch,300,3,True,Не указан в источнике,1
+687,Red Rolfe,Greyjoy,299,2,True,Не указан в источнике,1
+688,Reek,Без принадлежности,299,2,True,Не указан в источнике,1
+689,Renly Baratheon,Baratheon,299,2,True,Не указан в источнике,2
+690,Reysen,Night's Watch,,,False,Не указан в источнике,1
+691,Reznak mo Reznak,Без принадлежности,,,False,Не указан в источнике,1
+692,Rhaegar Frey,Без принадлежности,300,5,True,Не указан в источнике,1
+693,Rhogoro,Без принадлежности,,,False,Не указан в источнике,1
+694,Ricasso,Martell,,,False,Не указан в источнике,2
+695,Richard Horpe,Baratheon,,,False,Не указан в источнике,1
+696,Rickard Karstark,Stark,299,3,True,Не указан в источнике,3
+697,Rickard Ryswell,Stark,,,False,Не указан в источнике,1
+698,Rickon Stark,Stark,,,False,Не указан в источнике,2
+699,Rigney,Без принадлежности,,,False,Не указан в источнике,1
+700,Robar Royce,Baratheon,299,2,True,Не указан в источнике,3
+701,Robb Stark,Stark,299,3,True,Не указан в источнике,3
+702,Robert Baratheon,Baratheon,298,1,True,Не указан в источнике,1
+703,Robert Arryn,Arryn,,,False,Не указан в источнике,3
+704,Robett Glover,Stark,,,False,Не указан в источнике,3
+705,Robin Flint,Stark,299,3,True,Не указан в источнике,3
+706,Robin Moreland,Lannister,,,False,Не указан в источнике,1
+707,Robin Ryger,Tully,,,False,Не указан в источнике,3
+708,Rodrik Cassel,Stark,299,2,True,Не указан в источнике,2
+709,Rodrik Harlaw,Greyjoy,,,False,Не указан в источнике,1
+710,Rodrik Ryswell,Без принадлежности,,,False,Не указан в источнике,1
+711,Roger Hogg,Lannister,,,False,Не указан в источнике,1
+712,Roger Ryswell,Stark,,,False,Не указан в источнике,1
+713,Roland Crakehall (Lord),Lannister,,,False,Не указан в источнике,1
+714,Rolder,Lannister,,,False,Не указан в источнике,1
+715,Rolfe,Greyjoy,,,False,Не указан в источнике,1
+716,Rollam Westerling,Stark,,,False,Не указан в источнике,1
+717,Rolfe the Dwarf,Greyjoy,300,5,True,Не указан в источнике,1
+718,Rolley,Night's Watch,299,3,True,Не указан в источнике,1
+719,Rolly Duckfield,Targaryen,,,False,Не указан в источнике,1
+720,Rolph Spicer,Lannister,,,False,Не указан в источнике,1
+721,Romny Weaver,Greyjoy,,,False,Не указан в источнике,1
+722,Ronald Storm,Без принадлежности,,,False,Не указан в источнике,1
+723,Ronnel Harclay,Night's Watch,,,False,Не указан в источнике,1
+724,Ronnet Connington,Baratheon,,,False,Не указан в источнике,3
+725,Roose Bolton,Stark,,,False,Не указан в источнике,4
+726,Roose Ryswell,Без принадлежности,,,False,Не указан в источнике,1
+727,Rorge,Без принадлежности,300,4,True,Не указан в источнике,3
+728,Roslin Frey,Без принадлежности,,,False,Не указан в источнике,1
+729,Rowan,Wildling,300,5,True,Не указан в источнике,1
+730,Rudge,Night's Watch,,,False,Не указан в источнике,1
+731,Rusty Flowers,Night's Watch,,,False,Не указан в источнике,1
+732,Ryger Rivers,Без принадлежности,,,False,Не указан в источнике,1
+733,Ryk,Wildling,,,False,Не указан в источнике,1
+734,Rupert Brax,Lannister,299,2,True,Не указан в источнике,1
+735,Ryman Frey,Без принадлежности,300,4,True,Не указан в источнике,2
+736,Rymolf Stormdrunk,Greyjoy,,,False,Не указан в источнике,1
+737,Ryon Allyrion,Martell,,,False,Не указан в источнике,2
+738,Salladhor Saan,Baratheon,,,False,Не указан в источнике,2
+739,Sallor,Без принадлежности,299,3,True,Не указан в источнике,1
+740,Samwell Tarly,Night's Watch,,,False,Не указан в источнике,5
+741,Sandor Clegane,Без принадлежности,300,4,True,Не указан в источнике,4
+742,Sawane Botley,Greyjoy,299,4,True,Не указан в источнике,1
+743,Sansa Stark,Stark,,,False,Не указан в источнике,4
+744,Sarella Sand,Martell,,,False,Не указан в источнике,1
+745,Sarra Frey,Без принадлежности,,,False,Не указан в источнике,1
+746,Satin,Night's Watch,,,False,Не указан в источнике,3
+747,Sawwood,Night's Watch,,,False,Не указан в источнике,1
+748,Sedgekins,Без принадлежности,,,False,Не указан в источнике,1
+749,Selyse Florent,Baratheon,,,False,Не указан в источнике,3
+750,Senelle,Lannister,300,4,True,Не указан в источнике,1
+751,Serra Frey,Без принадлежности,,,False,Не указан в источнике,1
+752,Shadrich,Без принадлежности,,,False,Не указан в источнике,1
+753,Shae,Lannister,300,3,True,Не указан в источнике,3
+754,Shagga,Lannister,,,False,Не указан в источнике,2
+755,Shagwell,Без принадлежности,300,4,True,Не указан в источнике,3
+756,Sharna,Без принадлежности,,,False,Не указан в источнике,1
+757,Shireen Baratheon,Baratheon,,,False,Не указан в источнике,3
+758,Shirei Frey,Без принадлежности,,,False,Не указан в источнике,1
+759,Shyra Errol,Baratheon,300,4,True,Не указан в источнике,1
+760,Sigfry Stonetree,Greyjoy,,,False,Не указан в источнике,1
+761,Skahaz mo Kandaq,Без принадлежности,,,False,Не указан в источнике,1
+762,Skinner,Без принадлежности,,,False,Не указан в источнике,1
+763,Small Paul,Night's Watch,299,3,True,Не указан в источнике,1
+764,Softfoot,Night's Watch,299,3,True,Не указан в источнике,1
+765,Sour Alyn,Без принадлежности,,,False,Не указан в источнике,1
+766,Spare Boot,Night's Watch,,,False,Не указан в источнике,1
+767,Spotted Cat,Без принадлежности,,,False,Не указан в источнике,1
+768,Spotted Pate of Maidenpool,Night's Watch,299,3,True,Не указан в источнике,1
+769,Squint,Greyjoy,299,2,True,Не указан в источнике,1
+770,Squirrel,Wildling,300,5,True,Не указан в источнике,1
+771,Stalwart Shield,Targaryen,300,5,True,Не указан в источнике,1
+772,Steelskin,Без принадлежности,,,False,Не указан в источнике,1
+773,Steffon Swyft,Lannister,,,False,Не указан в источнике,1
+774,Stevron Frey,Stark,299,2,True,Не указан в источнике,2
+775,Stiv,Wildling,298,1,True,Не указан в источнике,1
+776,Stone Thumbs,Wildling,299,3,True,Не указан в источнике,1
+777,Stonesnake,Night's Watch,,,False,Не указан в источнике,1
+778,Stygg,Greyjoy,,,False,Не указан в источнике,1
+779,Styr,Wildling,300,3,True,Не указан в источнике,1
+780,Sybassion,Без принадлежности,,,False,Не указан в источнике,1
+781,Sybell Spicer,Lannister,,,False,Не указан в источнике,2
+782,Sybelle Glover,Stark,,,False,Не указан в источнике,1
+783,Sylva Santagar,Martell,,,False,Не указан в источнике,1
+784,Symon Silver Tongue,Lannister,299,3,True,Не указан в источнике,2
+785,Symon Stripeback,Targaryen,,,False,Не указан в источнике,1
+786,Symond Frey,Без принадлежности,300,5,True,Не указан в источнике,1
+787,Symond Templeton,Arryn,,,False,Не указан в источнике,1
+788,Syrio Forel,Stark,298,1,True,Не указан в источнике,1
+789,Taena of Myr,Lannister,,,False,Не указан в источнике,2
+790,Tal Toraq,Targaryen,,,False,Не указан в источнике,1
+791,Tallad,Lannister,,,False,Не указан в источнике,3
+792,Tanda Stokeworth,Lannister,300,4,True,Не указан в источнике,2
+793,Tanton Fossoway,Baratheon,,,False,Не указан в источнике,1
+794,Ternesio Terys,Без принадлежности,,,False,Не указан в источнике,1
+795,Terrance Lynderly,Arryn,,,False,Не указан в источнике,1
+796,The Red Lamb,Targaryen,,,False,Не указан в источнике,1
+797,Theo Frey,Без принадлежности,,,False,Не указан в источнике,1
+798,Theodan Wells,Stark,,,False,Не указан в источнике,2
+799,Theomore Lannister,Без принадлежности,,,False,Не указан в источнике,1
+800,Theon Greyjoy,Greyjoy,,,False,Не указан в источнике,3
+801,Thistle,Wildling,300,5,True,Не указан в источнике,1
+802,Thoren Smallwood,Night's Watch,299,3,True,Не указан в источнике,2
+803,Thoros,Без принадлежности,,,False,Не указан в источнике,3
+804,Three Toes,Без принадлежности,,,False,Не указан в источнике,1
+805,Three-Tooth,Greyjoy,,,False,Не указан в источнике,1
+806,Tickler,Lannister,300,3,True,Не указан в источнике,2
+807,Tim Tangletongue,Night's Watch,,,False,Не указан в источнике,1
+808,Timeon,Без принадлежности,300,4,True,Не указан в источнике,2
+809,Timett,Lannister,,,False,Не указан в источнике,2
+810,Timon,Baratheon,,,False,Не указан в источнике,1
+811,Tion Frey,Lannister,299,3,True,Не указан в источнике,1
+812,Tobho Mott,Без принадлежности,,,False,Не указан в источнике,2
+813,Todder,Night's Watch,,,False,Не указан в источнике,3
+814,Todric,Greyjoy,299,2,True,Не указан в источнике,1
+815,Tom of Sevenstreams,Без принадлежности,,,False,Не указан в источнике,2
+816,Tomard,Stark,298,1,True,Не указан в источнике,1
+817,Tormund,Wildling,,,False,Не указан в источнике,2
+818,Torrek,Без принадлежности,,,False,Не указан в источнике,1
+819,Torrhen Karstark,Stark,298,1,True,Не указан в источнике,1
+820,Tothmure,Lannister,299,2,True,Не указан в источнике,1
+821,Tregar,Lannister,298,1,True,Не указан в источнике,1
+822,Tremond Gargalen,Martell,,,False,Не указан в источнике,2
+823,Tristifer Botley,Greyjoy,,,False,Не указан в источнике,2
+824,Triston Sunderland,Lannister,,,False,Не указан в источнике,1
+825,Tuffleberry,Без принадлежности,,,False,Не указан в источнике,1
+826,Tumberjon,Night's Watch,,,False,Не указан в источнике,1
+827,Tumco Lho,Targaryen,,,False,Не указан в источнике,1
+828,Tybero Istarion,Без принадлежности,,,False,Не указан в источнике,1
+829,Tycho Nestoris,Без принадлежности,,,False,Не указан в источнике,1
+830,Tyene Sand,Martell,,,False,Не указан в источнике,2
+831,Tymor,Greyjoy,299,2,True,Не указан в источнике,1
+832,Tyrek Lannister,Lannister,299,2,True,Не указан в источнике,2
+833,Tyrion Lannister,Lannister,,,False,Не указан в источнике,4
+834,Tyta Frey,Без принадлежности,,,False,Не указан в источнике,1
+835,Tytos Blackwood,Tully,,,False,Не указан в источнике,3
+836,Tytos Brax,Lannister,,,False,Не указан в источнике,2
+837,Tytos Frey,Без принадлежности,299,3,True,Не указан в источнике,1
+838,Tywin Lannister,Lannister,300,3,True,Не указан в источнике,3
+839,Ulf son of Umar,Lannister,298,1,True,Не указан в источнике,1
+840,Ulf the Ill,Greyjoy,299,2,True,Не указан в источнике,1
+841,Ulmer,Night's Watch,,,False,Не указан в источнике,2
+842,Ulwyck Uller,Martell,,,False,Не указан в источнике,2
+843,Umar,Без принадлежности,,,False,Не указан в источнике,1
+844,Umfred,Без принадлежности,,,False,Не указан в источнике,1
+845,Unella,Без принадлежности,,,False,Не указан в источнике,1
+846,Urreg,Night's Watch,299,2,True,Не указан в источнике,1
+847,Urswyck,Без принадлежности,,,False,Не указан в источнике,1
+848,Utherydes Wayn,Tully,,,False,Не указан в источнике,3
+849,Utt,Без принадлежности,299,3,True,Не указан в источнике,2
+850,Val,Wildling,,,False,Не указан в источнике,2
+851,Varamyr,Wildling,300,5,True,Не указан в источнике,2
+852,Vardis Egen,Arryn,298,1,True,Не указан в источнике,1
+853,Vargo Hoat,Без принадлежности,300,3,True,Не указан в источнике,2
+854,Varys,Targaryen,,,False,Не указан в источнике,4
+855,Vayon Poole,Stark,298,1,True,Не указан в источнике,2
+856,Victarion Greyjoy,Greyjoy,,,False,Не указан в источнике,3
+857,Viserys Targaryen,Targaryen,298,1,True,Не указан в источнике,1
+858,Vylarr,Lannister,,,False,Не указан в источнике,1
+859,Vyman,Tully,,,False,Не указан в источнике,3
+860,Waif,Без принадлежности,,,False,Не указан в источнике,2
+861,Walda Rivers (daughter of Aemon),Без принадлежности,,,False,Не указан в источнике,1
+862,Walder Frey,Без принадлежности,,,False,Не указан в источнике,2
+863,Walder Rivers,Без принадлежности,,,False,Не указан в источнике,2
+864,Wallen,Wildling,298,1,True,Не указан в источнике,1
+865,Walton,Без принадлежности,,,False,Не указан в источнике,3
+866,Wat (orphan),Без принадлежности,,,False,Не указан в источнике,1
+867,Wat (sailor),Без принадлежности,,,False,Не указан в источнике,1
+868,Watt,Night's Watch,299,3,True,Не указан в источнике,1
+869,Watty,Без принадлежности,,,False,Не указан в источнике,1
+870,Waymar Royce,Night's Watch,297,1,True,Не указан в источнике,1
+871,Wayn (guard),Stark,,,False,Не указан в источнике,1
+872,Weasel,Без принадлежности,,,False,Не указан в источнике,1
+873,Weeper,Wildling,,,False,Не указан в источнике,1
+874,Weese,Lannister,299,2,True,Не указан в источнике,1
+875,Wendel Manderly,Stark,299,3,True,Не указан в источнике,3
+876,Wendello Qar Deeth,Без принадлежности,,,False,Не указан в источнике,1
+877,Werlag,Greyjoy,299,2,True,Не указан в источнике,1
+878,Wex Pyke,Stark,,,False,Не указан в источнике,2
+879,Whalen Frey,Без принадлежности,,,False,Не указан в источнике,2
+880,Wilbert,Stark,298,3,True,Не указан в источнике,1
+881,Will,Night's Watch,297,1,True,Не указан в источнике,1
+882,Will (orphan),Без принадлежности,,,False,Не указан в источнике,1
+883,Willam Wells,Martell,300,5,True,Не указан в источнике,1
+884,Willem Lannister,Lannister,299,3,True,Не указан в источнике,1
+885,William Mooton,Tully,,,False,Не указан в источнике,1
+886,Willis Wode,Arryn,,,False,Не указан в источнике,1
+887,Willit,Lannister,,,False,Не указан в источнике,1
+888,Willow Witch-eye,Wildling,300,5,True,Не указан в источнике,1
+889,Willum,Tully,,,False,Не указан в источнике,1
+890,Woth,Night's Watch,299,2,True,Не указан в источнике,1
+891,Wulfe,Greyjoy,,,False,Не указан в источнике,2
+892,Wun Weg Wun Dar Wun,Wildling,,,False,Не указан в источнике,1
+893,Wyl (guard),Stark,298,1,True,Не указан в источнике,1
+894,Wyl the Whittler,Без принадлежности,299,3,True,Не указан в источнике,1
+895,Wylis Manderly,Stark,,,False,Не указан в источнике,3
+896,Wylla Manderly,Stark,,,False,Не указан в источнике,1
+897,Wyman Manderly,Stark,,,False,Не указан в источнике,2
+898,Wynafryd Manderly,Stark,,,False,Не указан в источнике,1
+899,Wynton Stout,Night's Watch,,,False,Не указан в источнике,1
+900,Xaro Xhoan Daxos,Без принадлежности,,,False,Не указан в источнике,2
+901,Xhondo,Без принадлежности,,,False,Не указан в источнике,1
+902,Yandry,Targaryen,,,False,Не указан в источнике,1
+903,Yellow Dick,Без принадлежности,300,5,True,Не указан в источнике,1
+904,Ygon Farwynd,Greyjoy,,,False,Не указан в источнике,1
+905,Ygritte,Wildling,299,3,True,Не указан в источнике,2
+906,Yohn Farwynd,Greyjoy,,,False,Не указан в источнике,1
+907,Yohn Royce,Arryn,,,False,Не указан в источнике,2
+908,Yoren,Night's Watch,299,2,True,Не указан в источнике,2
+909,Young Henly,Night's Watch,299,3,True,Не указан в источнике,1
+910,Ysilla,Targaryen,,,False,Не указан в источнике,1
+911,Zei,Stark,,,False,Не указан в источнике,1
+912,Zollo,Без принадлежности,,,False,Не указан в источнике,1
+913,Yurkhaz zo Yunzak,Без принадлежности,300,5,True,Не указан в источнике,1
+914,Yezzan Zo Qaggaz,Без принадлежности,300,5,True,Не указан в источнике,1
+915,Torwynd the Tame,Wildling,300,5,True,Не указан в источнике,1
+916,Talbert Serry,Tyrell,300,4,True,Не указан в источнике,1
